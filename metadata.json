@@ -1,0 +1,6 @@
+{
+  "name": "RoK Macro",
+  "description": "Ứng dụng chấm tọa độ từ video và tự động phát lại thao tác cảm ứng theo tỉ lệ màn hình cho Rise of Kingdoms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

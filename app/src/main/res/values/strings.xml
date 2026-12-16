@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">RoK Macro</string>
+    <string name="accessibility_service_label">RoK Macro — Tự động hóa thao tác</string>
+    <string name="accessibility_service_description">Phát lại chuỗi thao tác chạm và vuốt đúng vị trí bạn đã chấm trên video vào màn hình game Rise of Kingdoms, hỗ trợ thanh nút nổi điều khiển nhanh.</string>
+
+    <string name="nav_scripts">Kịch bản</string>
+    <string name="nav_calibration">Căn chỉnh</string>
+    <string name="nav_guide">Hướng dẫn</string>
+
+    <string name="status_accessibility_on">Trợ năng: Đã bật</string>
+    <string name="status_accessibility_off">Trợ năng: Chưa bật</string>
+    <string name="action_open_accessibility">Mở cài đặt Trợ năng</string>
+    <string name="action_toggle_overlay_on">Hiện nút nổi</string>
+    <string name="action_toggle_overlay_off">Ẩn nút nổi</string>
+    <string name="action_new_from_video">Tạo từ video</string>
+    <string name="action_import_json">Nhập JSON</string>
+    <string name="action_export_json">Xuất JSON</string>
+    <string name="action_preview_overlay">Xem thử điểm trên màn hình</string>
+    <string name="action_hide_preview">Ẩn điểm xem thử</string>
+    <string name="action_run_macro">Chạy ngay</string>
+    <string name="action_stop_macro">Dừng</string>
+    <string name="action_save">Lưu kịch bản</string>
+    <string name="action_pick_video">Chọn video quay màn hình</string>
+    <string name="action_restore_scout_preset">Khôi phục mẫu Dò sương</string>
+</resources>
